@@ -1,0 +1,47 @@
+---
+layout: layouts/base.njk
+bodyClass: home blog
+---
+
+<div class="header">
+  <a href="/" title="Steel's Magnolias" rel="home">
+    <h2 class="title">Steel's<br/><span class="pink">Magnolias</span></h2>
+  </a>
+</div>
+
+<div id="primary" class="full-width">
+  <div id="content" role="main">
+    <div class="row">
+      <div class="hero clearfix">
+        <div class="columns twelve">
+          <h2>Feed Yr Ears!</h2>
+          <div class="subheader">
+            This site used to be used for <a href="https://steelwagstaff.info" target="_blank">Steel Wagstaff</a>'s radio show. Now it's a home for Spotify playlists &amp; mixtapes. Listen to past shows &amp; playlists ↓ or follow me on <a href="https://open.spotify.com/user/steelwagstaff" target="_blank">Spotify</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <ul class="grid">
+      {% for post in collections.posts %}
+      <li class="wrap four columns post type-post status-publish format-standard hentry category-{{ post.data.categories[0] or 'spotify-playlists' }}">
+        <div class="entry-link">
+          <a href="{{ post.url }}" title="Permalink to {{ post.data.title }}" rel="bookmark"></a>
+        </div>
+        {% if post.data.featured_image %}
+        <div class="img_container">
+          <img src="{{ post.data.featured_image }}" alt="{{ post.data.title }}" loading="lazy">
+        </div>
+        {% endif %}
+        <div class="hide">
+          <h1 class="entry-title">{{ post.data.title }}</h1>
+          <footer class="entry-meta">
+            <span class="postdate">{{ post.date | dateFormat }}</span>
+            <span class="format standard">standard</span>
+          </footer>
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</div>

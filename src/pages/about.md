@@ -1,0 +1,10 @@
+---
+layout: layouts/page.njk
+title: "About"
+permalink: /about/
+---
+
+<div id="attachment_931" style="width: 460px" class="wp-caption alignright"><img loading="lazy" decoding="async" aria-describedby="caption-attachment-931" class="wp-image-931 size-full" title="Steel Wagstaff" src="http://music.steelwagstaff.info/wp-content/uploads/sites/2/2012/08/cedar_october_067-1.jpg" alt="Steel Wagstaff" width="450" height="675" srcset="https://music.steelwagstaff.info/wp-content/uploads/sites/2/2012/08/cedar_october_067-1.jpg 450w, https://music.steelwagstaff.info/wp-content/uploads/sites/2/2012/08/cedar_october_067-1-200x300.jpg 200w" sizes="auto, (max-width: 450px) 100vw, 450px" /><p id="caption-attachment-931" class="wp-caption-text">The proprietor of this site with his sidekick in sound.</p></div>
+<p>Hi. I’m <a href="http://steelwagstaff.info" target="_blank">Steel Wagstaff</a>. From July-December 2012, I hosted <em>Steel’s Magnolias</em>, a weekly music show on <a href="http://www.wsum.org">WSUM</a> (91.7FM), the University of Wisconsin-Madison’s student radio station, along with my friend Pete Hnilicka, a long time student radio volunteer. Each episode of <em>Steel’s Magnolias </em>was organized around a single shared theme.</p>
+<p>I stopped doing the show when I took a full-time job in January 2013, but have since been posting occasional Spotify playlists in lieu of a live broadcast. If you’ve got suggestions for songs, themes, ideas for future mixes, or just want to give me feedback about old shows or upcoming playlists, please <a href="mailto:steelwagstaff@gmail.com">send me an email</a>.</p>
+<p>In addition to my personal <a href="http://steelwagstaff.info" target="_blank">website & blog</a>, I also <a href="https://twitter.com/SteelWagstaff" target="_blank">tweet</a>, run a <a title="There are things / we live among" href="http://steelwagstaff.tumblr.com" target="_blank">Tumblr</a>, publish a <a href="http://otc.awesomecity.org/" target="_blank">podcast</a>, and have an Open <a href="https://open.spotify.com/user/steelwagstaff" target="_blank">Spotify profile</a>. Please follow me at any of these places if you’re interested.</p>

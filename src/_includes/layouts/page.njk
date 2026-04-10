@@ -1,0 +1,23 @@
+---
+layout: layouts/base.njk
+bodyClass: page
+---
+
+<div class="header">
+  <a href="/" title="Steel's Magnolias" rel="home">
+    <h2 class="title">Steel's<br/><span class="pink">Magnolias</span></h2>
+  </a>
+</div>
+
+<div id="primary" class="full-width">
+  <div id="content" role="main">
+    <article class="post type-page status-publish hentry">
+      <header class="entry-header">
+        <h1 class="entry-title">{{ title }}</h1>
+      </header>
+      <div class="entry-content">
+        {{ content | safe }}
+      </div>
+    </article>
+  </div>
+</div>

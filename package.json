@@ -1,0 +1,17 @@
+{
+  "name": "steels-magnolias",
+  "version": "1.0.0",
+  "description": "Steel's Magnolias - Spotify playlists and mixtapes, built with 11ty",
+  "main": "eleventy.config.js",
+  "scripts": {
+    "dev": "npx @11ty/eleventy --serve --watch",
+    "build": "npx @11ty/eleventy",
+    "migrate": "node migrate.js"
+  },
+  "keywords": ["music", "spotify", "playlists", "11ty"],
+  "author": "Steel Wagstaff",
+  "license": "ISC",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.5"
+  }
+}

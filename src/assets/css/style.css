@@ -1,0 +1,395 @@
+/*
+ Theme Name:   Magnolias
+ Theme URI:    http://steelwagstaff.com/magnolias/
+ Description:  Mixfolio Child Theme
+ Author:       Steel Wagstaff
+ Author URI:   http://steelwagstaff.com
+ Template:     mixfolio
+ Version:      1.0.0
+ Tags:         black, white, light, one-column, two-columns, right-sidebar, custom-background, custom-header, custom-menu, featured-images, flexible-header, full-width-template, post-formats, rtl-language-support, sticky-post, theme-options, translation-ready, photoblogging
+ Text Domain:  mixfolio-child
+*/
+@import url("mixfolio.css");
+@import url("mobile.css");
+@import url("https://fonts.googleapis.com/css?family=Knewave|Open+Sans:400,400i,700,700i");
+
+/* Content */
+* {
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#page {
+	background: url("images/bkgrnd.png");
+}
+
+body {
+	font-family: 'Open Sans', sans-serif;
+	line-height: 1.4;
+}
+
+a:hover {
+	color: #333;
+}
+
+#branding {
+	margin-bottom: 15px;
+}
+
+#branding-inner {
+	padding: 1rem 0 0;
+}
+
+#branding h1 a {
+	padding: 8px 0;
+	margin: 0 10px 0 0;
+	font-weight: 500;
+}
+#branding h1 a::after {
+	content: ": ";
+	margin-left: -5px;
+}
+
+#site-title, #site-description {
+	display: inline-block;
+	clear: none;
+	float: left;
+}
+
+#site-title {
+	margin-left: 0px;
+}
+
+#site-description {
+	padding: 10px 20px 0 0;
+	font-weight: 400;
+}
+
+#branding div > ul {
+	top: 0;
+}
+
+#branding form {
+	margin: 0;
+}
+
+#branding #searchform input#s {
+	margin: 0;
+	width: 125px;
+}
+
+header, .hero {
+	font-family: "Helvetica Neue", "HelveticaNeue", Helvetica, "Open Sans", Arial, "Lucida Grande", sans-serif; 
+}
+
+.page-header {
+	background: white;	
+	padding: 15px 2.5%;
+	margin-bottom: 20px;
+}
+
+.page-header h1.page-title, .entry-header .entry-title {
+	color: #f4066f;
+	margin-bottom: 15px;
+	text-transform: uppercase;
+	font-size: 3em;
+	font-family: "Knewave", display;
+	font-weight: 400;
+	padding-bottom: 10px;
+	border-bottom: 2px solid #333;
+}
+
+.page-header h1.page-title {
+	margin-bottom: 0;
+	border-bottom: none;
+}
+
+.page-header h2 {
+	color: #777;
+	font-size: 16px;
+	margin: 0;
+	font-weight: 300;
+	letter-spacing: 1px;
+	text-transform: uppercase;
+}
+
+div.subheader {
+	font-size: 2rem;
+	line-height: 1.5;
+
+}
+
+.entry-header .entry-meta {
+	margin-bottom: 1.2em
+}
+
+.entry-content p {
+	font-size: 1.6rem;
+	line-height: 1.5;
+}
+
+.entry-meta {
+	font-weight: 600;
+}
+
+a {
+	color: #f4066f;
+}
+
+audio {
+	width: 100%;
+	margin-top: 10px;
+}
+
+iframe {
+	width: 100%;
+	height: 720px;
+}
+
+.button, input#searchsubmit, input#submit, #nav-below a, #nav-above a, #image-navigation a {
+	background-color: #f4066f; 
+	color: #fff;
+}
+
+.button:hover, input#searchsubmit:hover, input#submit:hover, .home nav#nav-below a:hover, .home nav#nav-above a:hover, #image-navigation a:hover, #nav-below a:hover, #nav-above a:hover 
+{ 
+	background-color: #333; 
+	color: #f4066f; 
+	text-decoration: none 
+}
+
+.img_container {
+	width: 100%;
+	overflow: hidden;
+}
+
+.img_container img {
+	max-width: none;
+	max-height: 100%;	
+}
+
+div#primary, div#secondary {
+	background: white;
+}
+
+.header {
+	background-image:url("images/magnolia.jpg");
+	background-size: cover;
+	height: 300px;
+	margin-bottom: 20px;
+	position: relative;
+}
+
+.header h2 {
+	font-variant: small-caps;
+	font-size: 150px;
+	margin-left: 60px;
+	position: absolute;
+	bottom: 15px;
+	line-height: 90px;
+	font-family: "Knewave", display;
+	font-weight: 400;
+	color: #666;
+}
+
+.header h2:hover, .header h2:hover .pink {
+	color: #333;
+}
+
+
+.pink {
+	color: #f4066f;
+	font-size: 100px;
+}
+
+.header, .hero, div#primary, div#secondary, .page-header, .img_container, .hide  {
+	-moz-border-radius: 10px;
+	-webkit-border-radius: 10px;
+	border-radius: 10px;
+}
+
+.header, .hero, .img_container, .hide {
+	-moz-box-shadow: 0px 2px 3px #222;
+	-webkit-box-shadow: 0px 2px 3px #222;
+	box-shadow: 0px 2px 3px #222;
+}
+
+.hero {
+	padding: 10px 60px;
+}
+.hero h2 {
+	text-transform: uppercase;
+	font-weight: 300;
+}
+
+.hero .columns.four {
+	margin-top: 10px;
+}
+
+.subheader img {
+	width: 15%;
+	height: auto;
+	float: right;
+}
+div#primary {
+	padding: 15px 2.5% 0 2.5%;
+	margin: 0;
+	width: 65%;
+}
+
+div#secondary {
+	padding: 15px 2.5% 0 2.5%;
+	margin: 0;
+	width: 25%;
+}
+
+div#primary.full-width {
+	width: 95%;
+	padding: 15px 2.5% 0 2.5%;
+}
+
+.home div#primary.full-width {
+	background: none;
+	width: 100%;
+	padding: 0;
+}
+
+.hide {
+	background-color: rgba(244, 6, 111, 0.8)
+}
+
+.grid .entry-title {
+	border-bottom: 1px solid #333;
+}
+
+.postcomments, .postdate {
+	color: #333;
+}
+
+#colophon {
+	margin: 1em auto 0;
+}
+
+@media only screen and (min-width:768px) and (max-width: 945px) {
+	div.subheader {
+		font-size: 16px;	
+	}
+	.hero.clearfix h2 {
+		font-size: 58px;
+	}
+	#branding #searchform input#s {
+	width: 85px;
+}
+}
+ 
+@media only screen and (max-width: 767px) {
+	div#primary, div#secondary {
+		width: 95%;
+	}
+		
+	div.subheader {
+		font-size: 21px;
+	}
+	.hero.clearfix h2 {
+		font-size: 62px;
+	}
+
+@media only screen and (max-width: 672px) {
+	div.subheader {
+		font-size: 17px;
+	}
+
+}
+
+
+@media only screen and (max-width: 580px) {
+	.header h2, .header h2 .pink {
+		font-size: 80px;
+		line-height: 80px;
+	}
+	.header h2 {
+		font-size: 120px;
+		margin-left: 25px;
+	}
+	.hero.clearfix {
+	padding: 10px 25px;
+	}
+	
+	.hero.clearfix h2 {
+		font-size: 54px;
+	}
+	
+}
+
+@media only screen and (max-width: 520px) {
+	div.subheader {
+		font-size: 15px;
+	}
+	.entry-header h1.entry-title {
+		font-size: 32px;
+	}
+	
+	.entry-content p {
+		font-size: 14px;
+		line-height: 21px;
+	}
+	
+}
+
+@media only screen and (max-width: 455px) {
+	#site-title {
+		margin-left: 0;
+	}
+	
+	.header {
+		height: 180px;
+	}
+	
+	.header h2, .header h2 .pink {
+		font-size: 50px;
+		line-height: 60px;
+	}
+	.header h2 {
+		font-size: 75px;
+		margin-left: 25px;
+	}
+	.hero.clearfix h2 {
+		font-size: 36px;
+	}
+	div.subheader {
+		font-size: 11px;
+	}
+	.subheader img {
+	display: none;
+	}
+}
+
+@media only screen and (max-width: 320px) {
+	#site-title {
+		font-size: 13px;
+	}
+	
+	.header {
+		height: 180px;
+	}
+	
+	.header h2, .header h2 .pink {
+		font-size: 41px;
+		line-height: 45px;
+	}
+	.header h2 {
+		font-size: 62px;
+		margin-left: 10px;
+	}
+	.hero.clearfix {
+	padding: 10px;
+	}
+	.hero.clearfix h2 {
+		font-size: 26px;
+	}
+	div.subheader {
+		font-size: 9px;
+	}
+	.subheader img {
+	display: 

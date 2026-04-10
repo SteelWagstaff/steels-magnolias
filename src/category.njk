@@ -1,0 +1,54 @@
+---
+layout: layouts/base.njk
+pagination:
+  data: collections
+  size: 1
+  alias: category
+bodyClass: archive category
+permalink: "/category/{{ category }}/index.html"
+---
+
+{% set categoryMap = {
+  "spotify-playlists": {"name": "Spotify Playlists"},
+  "mix-tapes": {"name": "Mix Tapes"},
+  "radio-shows": {"name": "Radio Shows"}
+} %}
+
+{% if categoryMap[category] %}
+<div class="header">
+  <a href="/" title="Steel's Magnolias" rel="home">
+    <h2 class="title">Steel's<br/><span class="pink">Magnolias</span></h2>
+  </a>
+</div>
+
+<div id="primary" class="full-width">
+  <div id="content" role="main">
+    <header class="page-header">
+      <h1 class="page-title">{{ categoryMap[category].name }}</h1>
+    </header>
+
+    <ul class="grid">
+      {% set catPosts = collections[category] %}
+      {% for post in catPosts %}
+      <li class="wrap four columns post type-post status-publish format-standard hentry">
+        <div class="entry-link">
+          <a href="{{ post.url }}" title="Permalink to {{ post.data.title }}" rel="bookmark"></a>
+        </div>
+        {% if post.data.featured_image %}
+        <div class="img_container">
+          <img src="{{ post.data.featured_image }}" alt="{{ post.data.title }}" loading="lazy">
+        </div>
+        {% endif %}
+        <div class="hide">
+          <h1 class="entry-title">{{ post.data.title }}</h1>
+          <footer class="entry-meta">
+            <span class="postdate">{{ post.date | dateFormat }}</span>
+            <span class="format standard">standard</span>
+          </footer>
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</div>
+{% endif %}

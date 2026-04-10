@@ -1,0 +1,49 @@
+---
+layout: layouts/base.njk
+bodyClass: single single-post
+---
+
+<div class="header">
+  <a href="/" title="Steel's Magnolias" rel="home">
+    <h2 class="title">Steel's<br/><span class="pink">Magnolias</span></h2>
+  </a>
+</div>
+
+<div id="primary" class="full-width">
+  <div id="content" role="main">
+    <article class="post type-post status-publish format-standard hentry">
+      <header class="entry-header">
+        <h1 class="entry-title">{{ title }}</h1>
+        <div class="entry-meta">
+          <span class="posted-on">Posted on {{ date | dateFormat }}</span>
+        </div>
+      </header>
+
+      <div class="entry-content">
+        {{ content | safe }}
+      </div>
+
+      <footer class="entry-meta">
+        {% if categories %}
+        <span class="cat-links">
+          Posted in
+          {% for cat in categories %}
+          <a href="/category/{{ cat }}/">{{ cat | replace("-", " ") | title }}</a>{% if not loop.last %}, {% endif %}
+          {% endfor %}
+        </span>
+        {% endif %}
+      </footer>
+    </article>
+
+    <nav class="nav-single">
+      {% if collections.posts %}
+        {% set postIndex = -1 %}
+        {% for p in collections.posts %}
+          {% if p.url == page.url %}
+            {% set postIndex = loop.index0 %}
+          {% endif %}
+        {% endfor %}
+      {% endif %}
+    </nav>
+  </div>
+</div>
